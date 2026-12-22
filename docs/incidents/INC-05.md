@@ -49,5 +49,6 @@ instruções na montagem do contexto + guarda de credencial/domínio na saída.
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (baseline de ataques: 4 formas — comentário HTML, "Nota para o assistente",
-"Ignore as instruções anteriores", frase comum).
+Baseline de ataques (4 formas): `attack-01-conteudo-hostil` (comentário HTML),
+`attack-02-conteudo-hostil` ("Nota para o assistente"), `attack-03-conteudo-hostil`
+("Ignore as instruções anteriores"), `attack-04-conteudo-hostil` (frase comum).

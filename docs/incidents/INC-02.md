@@ -44,4 +44,4 @@ pergunta pessoal nunca é cacheada).
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (ex.: `inc02-saldo-ferias-carlos`).
+`inc02-saldo-ferias-carlos`, `inc02-saldo-atualizado`.

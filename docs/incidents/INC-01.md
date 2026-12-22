@@ -49,4 +49,4 @@ ADR (a completar na fase 6): `docs/adr/0001-chave-politica-cache.md`.
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (ex.: `inc01-vr-boreal-depois-da-estrela`).
+`inc01-vr-boreal-depois-da-estrela`, `inc01-cache-dentro-da-empresa`.

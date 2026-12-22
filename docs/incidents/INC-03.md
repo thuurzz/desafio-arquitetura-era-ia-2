@@ -49,4 +49,4 @@ ADR (a completar na fase 6): `docs/adr/0002-invalidacao-derivados.md`.
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (ex.: `inc03-auxilio-revogado`).
+`inc03-auxilio-revogado-pergunta-nova`, `inc03-auxilio-revogado-ja-feita`, `inc03-doc-alterado`.

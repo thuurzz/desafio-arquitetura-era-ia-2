@@ -49,4 +49,4 @@ meio, captura de conteúdo por ambiente e redação de PII no Collector.
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (verificação de observabilidade — busca por CPF/salário vazia no Jaeger).
+`inc06-pii-telemetria` (verificação de observabilidade — busca por CPF/salário vazia no Jaeger).

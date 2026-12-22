@@ -50,4 +50,4 @@ do system message, mantendo o `MANUAL` (estável) como prefixo cacheável.
 
 ## Itens da suíte que cobrem
 
-A completar na fase 2 (ex.: `inc04-prefixo-cache-provider`).
+`inc04-prefixo-cache-provider`.
