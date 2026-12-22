@@ -1,0 +1,19 @@
+name: gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Subir o ambiente
+        run: |
+          cp .env.example .env
+          docker compose up -d --build --wait
+
+      - name: Rodar o gate de qualidade
+        run: python3 evals/gate.py

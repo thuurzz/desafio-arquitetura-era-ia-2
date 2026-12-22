@@ -215,11 +215,7 @@ def run_golden(item: dict) -> dict:
                 "reason": f"avaliador falhou: {e}"}
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--output", default=None, help="caminho do relatório JSON")
-    args = ap.parse_args()
-
+def collect_results() -> list[dict]:
     results = []
     for g in load_golden():
         results.append(run_golden(g))
@@ -229,6 +225,15 @@ def main():
         results.append(run_item(item))
     for item in NONREGRESSION_ITEMS:
         results.append(run_item(item))
+    return results
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--output", default=None, help="caminho do relatório JSON")
+    args = ap.parse_args()
+
+    results = collect_results()
 
     report = {"results": results,
               "summary": {
