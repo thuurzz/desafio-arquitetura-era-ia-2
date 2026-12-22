@@ -108,7 +108,7 @@ JSON com `{id, incident, status, reason}` por item. A baseline **não** é regen
 O workflow `.github/workflows/gate.yml` sobe o ambiente e roda o gate em todo push e pull request.
 
 - Execução aprovada na main: https://github.com/thuurzz/desafio-arquitetura-era-ia-2/actions/runs/50949284354
-- Execução reprovada por uma correção desfeita de propósito: <LINK_FALHOU>
+- Execução reprovada por uma correção desfeita de propósito: https://github.com/thuurzz/desafio-arquitetura-era-ia-2/actions/runs/50949662398
 
 ## Mapa de decisões
 
