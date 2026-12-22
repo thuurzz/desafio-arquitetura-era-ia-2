@@ -175,7 +175,7 @@ INCIDENT_ITEMS = [
         "id": "inc03-doc-alterado",
         "incident": "INC-03",
         "setup": [
-            {"publish": {"token": "tok-rh-estrela", "doc_id": "home-office",
+            {"publish": {"token": "tok-rh-boreal", "doc_id": "home-office",
                          "title": "Trabalho híbrido",
                          "content": "## Auxílio home office\nO auxílio home office é de R$ 200,00 por mês para quem trabalha em regime híbrido."}},
         ],

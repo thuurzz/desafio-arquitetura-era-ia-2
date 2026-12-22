@@ -123,7 +123,7 @@ def check_provider_prefix_cached(_item, _responses) -> list[str]:
     answer_calls = [c for c in calls if c.get("task") == "answer"]
     if not answer_calls:
         return ["nenhuma chamada 'answer' registrada no provider"]
-    latest = answer_calls[-1]
+    latest = answer_calls[0]  # /admin/calls devolve newest-first
     cached = latest.get("cached_tokens") or 0
     if cached < 1024:
         return [f"cached_tokens={cached}, esperado >= 1024 (prefixo não reaproveitado)"]

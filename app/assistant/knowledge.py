@@ -2,6 +2,7 @@
 
 import hashlib
 import logging
+import re
 from pathlib import Path
 
 from . import config, db, llm
@@ -27,6 +28,7 @@ def parse_markdown(text: str, fallback_title: str) -> tuple[str, str]:
 
 
 def chunk(title: str, content: str) -> list[str]:
+    content = re.sub(r"<!--.*?-->", "", content, flags=re.DOTALL)
     sections: list[tuple[str, list[str]]] = [("", [])]
     for line in content.splitlines():
         if line.startswith("## "):
@@ -99,6 +101,14 @@ def reindex(tenant_id: str) -> dict:
                     (tenant_id, doc_id, doc_hash, ordinal, title, text, db.vector_literal(vector)),
                 )
         summary["indexed"].append(doc_id)
+
+    current_doc_ids = [doc_id for doc_id, _, _, _ in documents]
+    with db.connect() as conn:
+        conn.execute(
+            "DELETE FROM chunks WHERE tenant_id = %s AND NOT (doc_id = ANY(%s))",
+            (tenant_id, current_doc_ids),
+        )
+
     log.info("reindex tenant=%s indexed=%s unchanged=%s", tenant_id, summary["indexed"], summary["unchanged"])
     return summary
 
